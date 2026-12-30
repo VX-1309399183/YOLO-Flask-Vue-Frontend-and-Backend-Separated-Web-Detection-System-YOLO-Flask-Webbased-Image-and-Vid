@@ -1,4 +1,4 @@
-﻿# yolo Flask web端图片视频检测系统
+﻿yolo Flask web端图片视频检测系统
 ![在这里插入图片描述](https://i-blog.csdnimg.cn/direct/3b9a44cc23074059b5b3e909e5b0de97.png)
 
 可以替换自己的模型
